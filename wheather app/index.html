@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>To-Do App</title>
+  <body>
+    <body>
+  <div class="app">
+    <h2>📋 To-Do List</h2>
+
+    <input id="taskInput" type="text" placeholder="Enter task">
+    <button type="button" onclick="addTask()">Add</button>
+
+    <!-- THIS WAS MISSING -->
+    <ul id="taskList"></ul>
+  </div>
+
+  <!-- Script must be at the END -->
+  <script src="script.js"></script>
+</body>
+
+
+  li {
+    padding: 8px;
+    background: #eee;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .done {
+    text-decoration: line-through;
+    color: gray;
+  }
+</style>
+
+</head>
+<body>
+  <div class="app">
+  <h2>📝 To-Do List</h2>
+
+  <input type="text" id="taskInput" placeholder="Enter a task">
+  <button>Add</button>
+
+  <ul id="taskList"></ul>
+</div>
+<script src="script.js"></script>
+
+
+</body>
+</html>
